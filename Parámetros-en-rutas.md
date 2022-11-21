@@ -1,6 +1,8 @@
 * En urls.py:
 `path('contacto/<str:nombre>/<str:apellido>', views.contacto, name="contacto")`
 
+<[tipo de dato]:[nombre de parámetro]>
+
 * En views.py
 1. no opcionales
 > `def contacto(request, nombre, apellido):`
