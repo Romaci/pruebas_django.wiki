@@ -1,6 +1,7 @@
 * En views.py
 ```
-from django.shortcuts import render, HttpResponse, redirect```
+from django.shortcuts import render, HttpResponse, redirect
+```
 
 ```
 def chau_mundo(request, redirigir=0):
@@ -13,4 +14,5 @@ def chau_mundo(request, redirigir=0):
 ```
 * En ulrs.py
 ```
-path('chau_mundo/<int:redirigir>', views.chau_mundo, name= "chau")```
+path('chau_mundo/<int:redirigir>', views.chau_mundo, name= "chau")
+```
