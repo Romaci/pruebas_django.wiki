@@ -1,3 +1,5 @@
+1. Importar en la views.py redirect de django
+ 
 * En views.py
 ```
 from django.shortcuts import render, HttpResponse, redirect
