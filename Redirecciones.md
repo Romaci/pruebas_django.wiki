@@ -8,5 +8,5 @@
         `<h1>CHAUCHIS</h1>`
      `""")`
 
-*En ulrs.py
+* En ulrs.py
 `path('chau_mundo/<int:redirigir>', views.chau_mundo, name= "chau")`
