@@ -1,1 +1,1 @@
-Welcome to the pruebas_django wiki!
+![Gráfico](https://espifreelancer.com/images/Django_mtv.webp)
