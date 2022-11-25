@@ -1,13 +1,5 @@
 * En settings.py 
 debo incluir en la Lista de Installed apps la app propia donde vos a contener todas las templates (en este caso "prueba")
-|_carpera raiz
-  |_app 1
-  |_app 2
-  |_app ...
-  |_app n
-  |_config_general     
-  |_db.sqlite3
-  |_manage.py    
 
 ```python
 INSTALLED_APPS = [
